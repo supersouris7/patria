@@ -32,7 +32,7 @@ RUN $JAVA_HOME/bin/jlink \
 # paquets ; reconstruite chaque jour avec les correctifs (amd64 et arm64). Figee par son empreinte, mise a jour par
 # Dependabot (.github/dependabot.yml). L'utilisateur 10001 et le dossier /data restent ceux des versions precedentes
 # (volumes existants).
-FROM cgr.dev/chainguard/glibc-dynamic:latest@sha256:db4aee413b04fe11b03de02385e3ae184eaf5c91d92ec413daf71416561a79e8
+FROM cgr.dev/chainguard/glibc-dynamic:latest@sha256:919b768a3ae235c639044797d63c217ccc268d0e4555d706610cd7cc76980db9
 
 # Fichiers du programme a root ; l'application tourne ensuite sous 10001, sans droit d'ecriture hors de /data et /tmp.
 USER 0:0
